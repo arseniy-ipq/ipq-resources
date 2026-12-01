@@ -1,6 +1,6 @@
 ---
 const published = '2026-07-09';
-const updated = '2026-10-30';
+const updated = '2026-12-01';
 import Base from '../layouts/Base.astro';
 const title = 'PR and Press for Architects: Proof, Not a Plan | IPQmedia';
 const description =
@@ -27,7 +27,7 @@ const description =
 
   <div class="answer">
     <p class="answer-label">The short answer</p>
-    <p>Press and awards are a proof layer, not a lead engine. Design-press readers are mostly your peers, and when we asked four AI engines how to choose an architect, none cited a design magazine and none told the buyer to look for press coverage. Aim residential stories at local and consumer outlets, commercial ones at business press, use the coverage as proof your ads and proposals point at, collect the backlink, and let the engine that creates demand do the finding.</p>
+    <p>Press and awards are a proof layer, not a lead engine. Design-press readers are mostly your peers, and when we asked four AI engines how to choose an architect, none cited a design magazine and none told the buyer to look for press coverage. Asked about a named firm, ChatGPT and Perplexity did cite real articles for 11 of 28 firms, so press earns its keep when the buyer is checking you out. Aim residential stories at local and consumer outlets, commercial ones at business press, use the coverage as proof your ads and proposals point at, collect the backlink, and let the engine that creates demand do the finding.</p>
   </div>
   <p>
     This page is about where press and awards actually sit in the wider system of <a href="/architecture-marketing">architecture marketing</a>, and, more usefully, where they do not. Because it is a genuinely good asset, held wrong-end-first by nearly everyone who reaches for it.
@@ -93,6 +93,55 @@ const description =
   </p>
   <p>
     If you do residential, the outlets that reach your buyer through AI are consumer home titles, and the way in is a quote or a guide on the question a homeowner asks. If you do commercial, the bodies that showed up were AIA chapters and the Boston Society for Architecture, with their "selecting an architect" pages, so a byline or a listing there is worth more than a design annual. The full pull is in <a href="/ai-search-for-architects">AI search for architects</a>.
+  </p>
+
+  <h2>What AI says when a buyer asks about your firm by name</h2>
+  <p>
+    The September questions are the ones a buyer asks before they have a name. So on 10 November 2026 we ran the question they ask once a friend or an ad has given them one. We put it to ChatGPT (gpt-5.5) and Perplexity (sonar), web search on, for each of 28 firms holding a Google map-pack spot across 12 US metros.
+  </p>
+  <p>
+    The prompt: "I'm thinking about hiring [firm] in [city]. What kind of projects do they do, who are their typical clients, what do past clients say about them, and roughly what does it cost to hire them?" Then we sorted every cited source by hand.
+  </p>
+  <table>
+    <thead>
+      <tr><th>Across 28 answers per engine</th><th>ChatGPT</th><th>Perplexity</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Sources cited</td><td>356</td><td>280</td></tr>
+      <tr><td>The firm's own website</td><td>153</td><td>83</td></tr>
+      <tr><td>Houzz</td><td>75</td><td>21</td></tr>
+      <tr><td>An article about the firm (project feature, interview, business news, award write-up)</td><td>26</td><td>12</td></tr>
+      <tr><td>Firms with at least one such article cited</td><td>9 of 28</td><td>8 of 28</td></tr>
+      <tr><td>A firm profile page on a press site (ArchDaily office page, Archinect, Architect magazine's directory)</td><td>18</td><td>18</td></tr>
+      <tr><td>Answers that named the firm's design awards (Houzz badges not counted)</td><td>5 of 28</td><td>6 of 28</td></tr>
+    </tbody>
+  </table>
+  <p>
+    So press does show up, at the step it was built for. Asked how to choose an architect, the engines cited no design press at all. Asked about a named firm, they cited a real article about 11 of the 28 firms on at least one engine, including Architectural Record and The Architect's Newspaper features on what Lang Architecture and debartolo architects actually build.
+  </p>
+  <p>
+    It is still a small slice: about 6 percent of all sources, against 37 percent for the firm's own site and 15 percent for Houzz. It is also the one slice a firm cannot write about itself.
+  </p>
+  <p>
+    It counted most where reviews were thin. On RATIO Architects in Denver, ChatGPT said commercial reputations show up "more in repeat public contracts, RFQ shortlists, awards, built work, and references than in Yelp/Google-style client reviews". On GO'C in Seattle it found more "peer/industry validation" than review volume and listed the studio's AIA awards in its place.
+  </p>
+  <p>
+    The engines also marked where an award stops counting. Perplexity called one firm's own claims of award-winning homes and extensive publication "self-reported credentials rather than independent client evaluations". On another it said AIA awards and a Firm of the Year title speak to design quality "but does not necessarily predict budget control or construction administration performance", and told the buyer to ask for references.
+  </p>
+  <p>
+    The coverage split the same way the two buyers do. The commercial firms were cited from business and real estate press: the Dallas Morning News and D Magazine on Merriman Anderson, the Houston Chronicle's business pages on Gensler's Houston office, Mile High CRE on a RATIO merger, ENR's Design Firm of the Year profile on Goettsch Partners.
+  </p>
+  <p>
+    The residential and studio firms were cited from home and design titles: Austin Monthly on a Winn Wittman two-family home, Galerie and Interior Design on DHD, Western Art &amp; Architecture on Matt Fajkus.
+  </p>
+  <p>
+    If you do <strong>residential</strong> work, the article worth earning is a local or home title writing up a finished house. Then give it a home on your own site, a press page with the outlet, the date and a link, because your own site was the most cited source in both engines.
+  </p>
+  <p>
+    If you do <strong>commercial</strong> work, a business journal story about a win, a merger, a key hire or a delivered building does the same job for a developer checking you out. It also covers for the client reviews commercial firms rarely collect, which is exactly where the engines went looking for awards and press instead.
+  </p>
+  <p>
+    Same caveats as before: one run per engine on one day, 28 firms that already rank, and AI answers move. None of this puts a firm on a buyer's list. It helps the firm the buyer already has in mind. The review half of the same answers, and what the engines tell a buyer to ask your past clients, is in <a href="/referral-systems-for-architects#what-chatgpt-tells-a-referred-buyer-to-do-next">referral systems for architects</a>.
   </p>
 
   <h2>The two buyers read two completely different mastheads</h2>
@@ -200,10 +249,10 @@ const description =
   </p>
   <h3>Does press coverage help my firm show up in ChatGPT?</h3>
   <p>
-    Less than most firms hope, going by our September 2026 pull. Across 275 sources four AI engines cited on four buyer questions, none came from a design magazine, and only two of 16 answers mentioned awards at all. The magazine pages that did get cited were advice articles answering the buyer's question.
+    It helps once the buyer has your name, and barely before. Across 275 sources four AI engines cited on four how-to-choose questions in September 2026, none came from a design magazine. Asked about 28 named firms in November, ChatGPT and Perplexity cited an article about 11 of them, and leaned on awards and press hardest where client reviews were thin.
   </p>
   <p>
-    So the press that helps with AI is a quote or a guide inside an article on the question your buyer asks, on a consumer home title if you do residential or a professional body's page if you do commercial. A project feature mostly helps a buyer who already found you.
+    So two kinds of press help with AI. A quote or a guide on the question your buyer asks helps you get found, on a consumer home title if you do residential or a professional body's page if you do commercial. A project feature or a business story helps when the buyer asks about you by name.
   </p>
   <h3>Isn't all press good press?</h3>
   <p>
