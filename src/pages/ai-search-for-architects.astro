@@ -1,10 +1,10 @@
 ---
 const published = '2026-09-10';
-const updated = '2026-11-05';
+const updated = '2026-12-10';
 import Base from '../layouts/Base.astro';
 const title = 'AI Search for Architects: What ChatGPT and Google Actually Cite | IPQmedia';
 const description =
-  "We asked four AI engines the four questions clients ask before hiring an architect and logged all 275 sources they cited. 63% came from another practice's own website, and every one of those pages was a guide, not a portfolio.";
+  "We asked four AI engines the four questions clients ask before hiring an architect, logged all 275 sources, then asked again three months later. Guides from other practices still won, but only one cited site in five was cited again.";
 ---
 
 <Base title={title} description={description} published={published} updated={updated}>
@@ -26,11 +26,10 @@ const description =
     <p class="answer-label">The short answer</p>
     <p>
       Across 16 answers from four AI engines, 63% of the 275 cited sources were a practice's own
-      website. Directories and marketplaces together accounted for 10%, and professional
-      associations 9%. Every practice page the engines cited was a guide answering the client's
-      question, with titles like "how to choose the right architect for your home" and "how to
-      choose a commercial architecture firm for your project". Not one portfolio page, project
-      gallery or services page was cited anywhere in the set.
+      website, against 10% for directories and 9% for associations. Every practice page cited was a
+      guide answering the client's question, like "how to choose a commercial architecture firm for
+      your project", and not one was a portfolio or services page. A December re-run found the same
+      pattern, but only one in five cited sites was cited again.
     </p>
   </div>
 
@@ -44,7 +43,7 @@ const description =
   <p>
     Each question went to four engines with live web search enabled: Perplexity (sonar), ChatGPT
     (gpt-4o), Gemini (2.5 Flash) and Claude (Sonnet 4.6), through the DataForSEO AI Optimization
-    API on 10 September 2026.
+    API on 10 September 2026. We repeated the same 16 questions on 10 December 2026, covered in <a href="#three-months-later-most-of-the-cited-sites-had-changed">the three-month re-run</a> below.
   </p>
   <p>
     We kept every citation each answer returned, resolved it to a domain, and classified the domain
@@ -151,6 +150,70 @@ const description =
     buyer questions into pages is in <a href="/content-marketing-for-architects#the-questions-your-buyers-are-already-typing">content marketing for architects</a>, and the technical layer that lets a crawler read any of it is in <a href="/seo-for-architects#what-about-ai-answers-eating-the-clicks">SEO for architects</a>.
   </p>
 
+  <h2>Three months later, most of the cited sites had changed</h2>
+  <p>
+    On 10 December 2026 we sent the same four questions to the same four engines, word for word.
+    Claude (Sonnet 4.6) and Perplexity (sonar) ran on the same models as in September. ChatGPT's
+    gpt-4o and Gemini 2.5 Flash are no longer offered through the API we use, so those two ran on their current versions,
+    gpt-5.5 and Gemini 3.8 Flash.
+  </p>
+  <table>
+    <tr><th>Same 16 questions</th><th>10 Sep 2026</th><th>10 Dec 2026</th></tr>
+    <tr><td>Answers that cited any source</td><td>12 of 16</td><td>11 of 16</td></tr>
+    <tr><td>Cited sources</td><td>275</td><td>159</td></tr>
+    <tr><td>Distinct domains</td><td>97</td><td>67</td></tr>
+    <tr><td>Share from a practice's own website</td><td>63.3%</td><td>54.7%</td></tr>
+    <tr><td>Practice URLs that were guides</td><td>39 of 39</td><td>34 of 34</td></tr>
+    <tr><td>Claude and Perplexity domains cited in September, and how many the same engine cited again on the same question</td><td>96</td><td>19 of 96</td></tr>
+  </table>
+  <p>
+    The pattern held. Practices' own guides were still more than half of all citations, and every
+    firm page that resolved to a URL was again a how-to-choose or what-it-costs article. Not one
+    portfolio page made it in either time.
+  </p>
+  <p>
+    What did not hold was who got cited. Of the 96 domains Claude and Perplexity cited in September,
+    19 were cited again by the same engine on the same question. Claude was steadier, keeping 10 of
+    28. Perplexity kept 9 of 68. The Los Angeles practice quoted 26 times in September was quoted
+    twice in December, by one engine.
+  </p>
+  <p>
+    The top of the list was stickier than the tail. Eight of September's ten most-cited domains
+    still appeared somewhere in December, at much lower counts. The pages that got cited heavily
+    once tended to stay in the pool, while the one-off citations mostly vanished.
+  </p>
+  <p>
+    One honest caveat. We did not ask the same question twice on the same day, so some of this
+    turnover is ordinary run-to-run variation rather than three months of change, and two of the
+    four engines changed models in between.
+  </p>
+  <p>
+    Our December sort also left 10% of citations
+    unclassified against 6% in September, so part of the dip in the practice share is how strictly
+    we sorted. Read the 19 of 96 as "a citation is not a permanent spot" rather than as a precise
+    decay rate.
+  </p>
+  <h3>If you do residential work</h3>
+  <p>
+    The cost question was the most stable of the four: 8 of its 20 September domains were back. It
+    is also the most crowded. 22 of its 53 December citations came from national cost-guide and
+    directory sites like HomeGuide, Fixr and HomeAdvisor. The four firm pages that held their place
+    on it are all fee guides with the price in the title, so a fee page that names real numbers is
+    the residential page worth writing first.
+  </p>
+  <h3>If you do commercial work</h3>
+  <p>
+    The developer question turned over almost completely. 35 domains were cited in September and 4
+    of them came back.
+  </p>
+  <p>
+    In December, four of the practice pages cited for it were written to a
+    developer by name in the title, such as "what developers should look for in a luxury
+    architecture firm". On the general commercial question, 10 of 39 citations went to AIA pages
+    and a city building department. The commercial answer is still the more institutional one, and
+    the developer slot is the most open door in the set right now.
+  </p>
+
   <h2>What AI actually sent to our own site</h2>
   <p>
     We publish guides like these ourselves, so we can measure the other half: who shows up after an
@@ -195,9 +258,14 @@ const description =
   </p>
   <p>
     There is a second limit worth stating. ChatGPT running gpt-4o returned zero cited sources on all
-    four of our questions and answered from what it already knew, telling the residential buyer to
-    ask friends, check the AIA and review portfolios. A meaningful share of AI answers about your
-    firm never touch the live web at all, and nothing you publish this quarter will change those.
+    four of our questions in September and answered from what it already knew, telling the
+    residential buyer to ask friends, check the AIA and review portfolios.
+  </p>
+  <p>
+    In December five of the
+    16 answers still cited nothing, two from ChatGPT and three from Gemini. A meaningful share of AI
+    answers about your firm never touch the live web at all, and nothing you publish this quarter
+    will change those.
   </p>
   <p>
     Search turned on does not make an answer sourced, either. When we asked ChatGPT and Perplexity in November 2026 what Google Ads cost an architecture firm, three of eight answers quoted clicks up to $40, a price Google's own data shows for none of the architect searches we track, laid out in <a href="/google-ads-for-architects#what-chatgpt-and-perplexity-tell-an-architect-google-ads-cos">Google Ads for architects</a>.
@@ -240,6 +308,14 @@ const description =
     July and early November 2026 and one booked a call, minutes after landing. The visit is rare because the
     engine answers the question itself. The person who does click has usually already decided you
     are worth a look, so make sure the page they land on has a clear next step.
+  </p>
+  <h3>If ChatGPT cites my firm once, will it keep citing it?</h3>
+  <p>
+    Not reliably. When we asked the same 16 questions three months apart, only 19 of the 96 domains
+    Claude and Perplexity cited the first time were cited again by the same engine on the same
+    question. The heavily cited pages held up better, eight of the top ten were still in the pool.
+    So a citation is something you keep earning: update the page with current numbers, and write
+    the next question your clients ask, rather than treating one mention as done.
   </p>
   <h3>How would I even check whether an AI recommends my firm?</h3>
   <p>
