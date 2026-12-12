@@ -1,10 +1,10 @@
 ---
 const published = '2026-07-05';
-const updated = '2026-11-11';
+const updated = '2026-12-12';
 import Base from '../layouts/Base.astro';
 const title = 'Google Business Profile for Architects: The Free Shortlist | IPQmedia';
 const description =
-  'People type "architect near me" about 18,100 times a month and Google answers with a map and three names. We counted the reviews behind the map pack in 12 US metros: the median firm had about 15, and five weeks later half the slots had changed hands. What decides the shortlist, how architects claim it, and where the map stops working.';
+  'People type "architect near me" about 18,100 times a month and Google answers with a map and three names. We counted the reviews behind the map pack in 12 US metros three times since October: the median firm had 12 to 15, and in December none of the firms that held their spot had added a review in a month. Plus what 69 firms said about Google and the directories on sales calls.';
 ---
 
 <Base title={title} description={description} published={published} updated={updated}>
@@ -22,7 +22,7 @@ const description =
 
   <div class="answer">
     <p class="answer-label">The short answer</p>
-    <p>To get an architecture firm into Google's map pack: claim the profile, pick the most specific category, fill every field, load real project photos, and collect reviews on a schedule, asked for at each project's happiest week. Profile signals and reviews together drive roughly half the local ranking, and the bar is low: across 12 US metros in October 2026, the median firm in the map pack had about 15 Google reviews, and when we re-ran the search in November, half of those 36 slots belonged to someone else. Residential firms get leads straight off the map. Commercial firms get their due-diligence check passed, which is quieter and worth just as much.</p>
+    <p>Claim the profile, pick the most specific category, fill every field, load real project photos, and ask for a review at each project's happiest week. The bar is low: across 12 US metros the median map-pack firm had 12 to 15 Google reviews in October, November and December 2026, and the 28 firms that held their slot from November to December added none in a month. Residential firms get leads straight off the map. Commercial firms get their due-diligence check passed, which is quieter and worth just as much.</p>
   </div>
 
   <h2>The shortlist Google runs without you</h2>
@@ -216,6 +216,85 @@ const description =
     The caveats from October still apply: two snapshots, one searcher position per city, and the October pulls did not log the exact coordinate, so part of the change can come from where the searcher stood. Read it as the size of the movement, not a precise rate.
   </p>
 
+  <h2>A third look in December: the pack settled and nobody added reviews</h2>
+  <p>
+    On 12 December 2026 we ran "architect near me" a third time: same 12 metros, same city-center coordinates as November, mobile. Then we matched every name against the 11 November pack and the 4 October one.
+  </p>
+  <table>
+    <thead>
+      <tr><th>What we checked</th><th>4 Oct to 11 Nov</th><th>11 Nov to 12 Dec</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Slots still held by the same firm</td><td>18 of 36</td><td>28 of 36</td></tr>
+      <tr><td>Metros that kept all three firms</td><td>1 of 12</td><td>4 of 12</td></tr>
+      <tr><td>Median Google reviews in the pack</td><td>14</td><td>12</td></tr>
+      <tr><td>Pack businesses with fewer than 20 reviews</td><td>30 of 36</td><td>30 of 36</td></tr>
+      <tr><td>Metros where first place was not the most reviewed</td><td>7 of 12</td><td>7 of 12</td></tr>
+    </tbody>
+  </table>
+  <p>
+    The pack that swapped half its names in five weeks moved far less in the next month. Los Angeles, Miami, Atlanta and Denver kept all three firms, and in Denver the three firms that replaced the whole pack in November all held. Across all three dates, 16 of the 36 slots belonged to the same firm the whole time. Two firms that dropped out in November came back in December: Ghost Architects in Dallas and StudioMET Architects in Houston.
+  </p>
+  <p>
+    The finding we did not expect: the 28 firms that kept their slot showed exactly the same Google review count on 12 December as on 11 November. Not one gained a review in 31 days. HKS in Dallas has shown 63 since October, and Gensler in Houston 24.
+  </p>
+  <p>
+    So in this sample, holding a spot took zero new reviews, and a firm adding even one fresh review a month would be out-collecting every firm that held its place. That fits the BrightLocal number above: 44 percent of consumers care whether a review is from the last month, and almost no one in these packs is giving them one.
+  </p>
+  <p>
+    If you do <strong>residential</strong> work, this is the opening. The small studios in these packs sit on review counts that did not move all month, so a review asked for at every move-in, plus a reply to each, puts you ahead of them on the one signal buyers check for freshness.
+  </p>
+  <p>
+    If you do <strong>commercial</strong> work, the big names held: HKS in Dallas and Chicago, Gensler in Houston and Boston, Goettsch in Chicago, ZGF in Seattle. SHoP Architects entered the New York pack at 4.4 stars, and Ziegler Cooper held Houston at 4.3, so a commercial firm does not need a perfect rating to show up, it needs a filled-in profile in the right category.
+  </p>
+  <p>
+    Limits: three snapshots, one searcher position per city, and the counts are the ones Google showed inside the pack, which can trail a profile by a few days. A month with no new reviews across 28 firms is still a month with no new reviews.
+  </p>
+
+  <h2>What 69 architecture firms said about Google and the directories on sales calls</h2>
+  <p>
+    We record our sales calls. Between June and November 2026 we kept 69 with architecture and design firms, then read every line where the firm owner said Google, maps, reviews, near me, listing, directory, Yelp, Houzz, Angi, Thumbtack or BuildZoom. We counted only what the firm said, never our side of the call.
+  </p>
+  <table>
+    <thead>
+      <tr><th>What the firm owner told us</th><th>Firms</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Mentioned their Google Business Profile, Google Maps or the map pack</td><td>0 of 69</td></tr>
+      <tr><td>Paid, or had paid, a lead directory (Thumbtack, Angi, Houzz, Yelp, BuildZoom)</td><td>5 of 69</td></tr>
+      <tr><td>Ran, or had run, Google Ads</td><td>5 of 69</td></tr>
+      <tr><td>Called the directory leads poor or getting worse</td><td>3 of 69</td></tr>
+      <tr><td>Said bad reviews were hurting them</td><td>1 of 69</td></tr>
+    </tbody>
+  </table>
+  <p>
+    The top row is the point of this section. Firms told us about every paid way they had tried to be found on a shelf, and nobody brought up the free shelf Google puts above all of them.
+  </p>
+  <p>
+    The paid shelves did not get good reviews. A solo residential architect working New Jersey and New York was getting "40 to 50 leads from Thumbtack a month", of which "only like one third of them actually is looking for [an] architect", right after a price rise of "like 10, 15%".
+  </p>
+  <p>
+    A residential and institutional firm in Rhode Island was paying "more than 100 per lead" on Angi or Houzz, "and they're not always good leads". A small design-build business tried Angi and BuildZoom and found that "most of them is a fake lead".
+  </p>
+  <p>
+    The one kind word went to Yelp. A residential building designer in Maryland said "Yelp didn't do too bad" and said it had brought "a few referrals", with one complaint: "to add anything on it, you have to pay for it monthly."
+  </p>
+  <p>
+    The most useful line came from a 10-designer design and engineering firm in San Diego, about attribution: "people tell us all the time they found us on Angie or Yelp or Thumbtack, but then they just went out and around to our website and called us directly." The same firm said, "We got hit with some bad reviews."
+  </p>
+  <p>
+    The map works the same way. A buyer who finds you in the pack taps through to the website, calls from there, and says they "found you online". Before you decide the profile does nothing, open its Performance view: <a href="https://support.google.com/business/answer/9918094?hl=en" rel="nofollow">Google reports calls, website clicks and direction requests</a> made from the profile, though it only counts calls placed with the profile's own call button.
+  </p>
+  <p>
+    If you do <strong>residential</strong> work, the per-lead directories are selling you the same homeowner who also types "architect near me", and the map version costs an afternoon plus a review habit. Keep a free Houzz profile as proof, which <a href="/houzz-for-architects">Houzz for architects</a> covers, and think hard before paying per lead for a buyer the directory can also send to other firms.
+  </p>
+  <p>
+    If you do <strong>commercial</strong> work, none of the commercial-only firms on these calls mentioned a directory.
+  </p>
+  <p>
+    When they talked about Google, they meant the paid side: a Texas commercial architecture and construction firm ran Google Ads and was "not sure if we've ever gotten a good lead from it", and a commercial and multifamily architect in Canada felt "ripped off" because "it was so expensive". Why that happens is in <a href="/google-ads-for-architects">Google Ads for architects</a>. The free profile still does your due diligence job either way.
+  </p>
+
   <h2>Where the map stops working</h2>
   <p>
     The pack rewards proximity, not portfolio. Distance is one of Google's
@@ -238,10 +317,14 @@ const description =
   </p>
   <h3>How many reviews do I need?</h3>
   <p>
-    Fewer than you think. In our October 12-metro count the median map-pack firm had 15.5 Google reviews and 25 of the 36 had fewer than 20. The November re-run came out at a median of 14. The realistic target is the count of the three firms Google shows in your city today, plus fresher.
+    Fewer than you think. In our October 12-metro count the median map-pack firm had 15.5 Google reviews and 25 of the 36 had fewer than 20. The November re-run came out at a median of 14 and the December one at 12. The realistic target is the count of the three firms Google shows in your city today, plus fresher.
   </p>
   <p>
     Recency matters to both sides: 44 percent of consumers in BrightLocal's 2026 survey care whether a review was posted in the last month. Two reviews a quarter, asked for at the happiest moment of each project, can quietly pass firms twice your age.
+  </p>
+  <h3>Do architects get good leads from Yelp, Angi or Thumbtack?</h3>
+  <p>
+    Rarely, going by our own calls. Five of the 69 firms we spoke with between June and November 2026 had paid a lead directory, and three called the leads poor or getting worse: a third of Thumbtack leads actually wanting an architect, more than $100 per lead on Angi or Houzz, "fake" leads on BuildZoom. The only positive one was Yelp, for a few referrals. Your Google profile reaches the same local buyers for free, and none of the 69 firms mentioned theirs.
   </p>
   <h3>I do commercial work across three metros. Does any of this matter?</h3>
   <p>
